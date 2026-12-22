@@ -1,0 +1,56 @@
+{
+  "username": "QuocHuannn",
+  "pixelName": "HUÂN",
+  "name": "Trương Quốc Huân",
+  "role": "Fullstack engineer at Ventra Rocket",
+  "location": "Ho Chi Minh City, Vietnam",
+  "about": [
+    { "message": "Building some-uiux, an open-source UI kit for AI products", "date": "Dec 2026" },
+    { "message": "Started VentraOmni, one inbox for every customer chat channel", "date": "Oct 2026" },
+    { "message": "Started EchoSEO, self-hosted SEO audits with an MCP server", "date": "Jul 2026" },
+    { "message": "Started Kello, a data API and price tracker for luxury watches", "date": "Mar 2026" },
+    { "message": "Joined GitHub", "date": "Jun 2021" }
+  ],
+  "stack": [
+    ["TypeScript", "siTypescript"], ["Go", "siGo"], ["Python", "siPython"], ["PHP", "siPhp"],
+    ["React", "siReact"], ["Next.js", "siNextdotjs"], ["Vue", "siVuedotjs"], ["Nuxt", "siNuxt"],
+    ["Tailwind", "siTailwindcss"], ["Laravel", "siLaravel"], ["PostgreSQL", "siPostgresql"], ["Redis", "siRedis"],
+    ["Docker", "siDocker"], ["Kubernetes", "siKubernetes"], ["Cloudflare", "siCloudflare"], ["Three.js", "siThreedotjs"]
+  ],
+  "growth": { "squareValue": 50 },
+  "projects": [
+    {
+      "slug": "some-uiux", "name": "some-uiux", "glyph": "window",
+      "description": "Open-source UI kit for AI products: 800+ React components, blocks and flows.",
+      "tags": ["React", "shadcn", "MIT"], "link": "https://github.com/QuocHuannn/some-uiux"
+    },
+    {
+      "slug": "echoseo", "name": "EchoSEO", "glyph": "search",
+      "description": "Self-hosted SEO audits that re-crawl your site to confirm each fix landed.",
+      "tags": ["TypeScript", "Workers", "MCP"], "link": "https://github.com/ventra-rocket/EchoSEO"
+    },
+    {
+      "slug": "kello", "name": "Kello", "glyph": "watch",
+      "description": "Market prices, official specs and price history for 40,000+ luxury watches.",
+      "tags": ["Nuxt", "Laravel", "Postgres"], "link": "https://kellowatch.com"
+    },
+    {
+      "slug": "ventraomni", "name": "VentraOmni", "glyph": "speech",
+      "description": "One inbox for WhatsApp, Messenger, Zalo and more, with automation and calling.",
+      "tags": ["Laravel", "Vue", "Flutter"], "status": "In development"
+    }
+  ],
+  "links": [
+    { "slug": "website", "label": "ventrarocket.vn", "glyph": "globe", "link": "https://ventrarocket.vn" },
+    { "slug": "linkedin", "label": "LinkedIn", "glyph": "linkedin", "link": "https://www.linkedin.com/in/truong-quoc-huan-325669319" },
+    { "slug": "email", "label": "Email me", "glyph": "mail", "link": "mailto:truonghuan0709@gmail.com" }
+  ],
+  "portrait": {
+    "note": "Pixels in avatar.jpg: the square to crop, and the background areas to leave empty. Run `npm run portrait` after changing them.",
+    "crop": { "left": 150, "top": 134, "size": 156 },
+    "background": [
+      [[150,130],[150,177],[160,177],[165,171],[177,156],[187,148],[198,143],[227,142],[227,138],[245,139],[256,142],[271,153],[286,165],[296,175],[308,181],[308,130]],
+      [[295,209],[299,211],[308,216],[308,288],[291,288],[291,279],[296,270]]
+    ]
+  }
+}

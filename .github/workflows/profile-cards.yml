@@ -1,0 +1,51 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 23 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "profile/**"
+      - "!profile/cards/**"
+      - "!profile/data/github.json"
+      - ".github/workflows/profile-cards.yml"
+
+concurrency:
+  group: profile-cards
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: profile/package-lock.json
+
+      - run: npm ci --omit=dev
+        working-directory: profile
+
+      - run: npm run fetch
+        working-directory: profile
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - run: npm run render
+        working-directory: profile
+
+      - name: Commit changed cards
+        run: |
+          git add README.md profile/cards profile/data/github.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: refresh profile cards"
+          git push
